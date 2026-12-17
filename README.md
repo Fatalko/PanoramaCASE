@@ -1,5 +1,7 @@
 # PanoramaCASEβ
 
+[![PanoramaCASEβ в сборе · Assembled PanoramaCASEβ](./images/panoramacase.webp)](https://fatalko.github.io/PanoramaCASE/)
+
 **[Открыть сайт · View live site](https://fatalko.github.io/PanoramaCASE/)** · [English](#english)
 
 PanoramaCASEβ — открытый компьютерный корпус с модульной рамой для 3D-печати. Радиатор стоит вертикально рядом с материнской платой, видеокарта лежит на отдельной опоре, а каждый из шести накопителей установлен в собственной съёмной кассете.
