@@ -12,6 +12,8 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 
 **Сейчас** — проверка посадки направляющих и доработка стойки радиатора 420 мм. Затем — пробная сборка и инструкция.
 
+**В планах** — генераторы опор и держателей для видеокарт, кабелей, блоков питания и материнских плат, быстросъёмные фиксаторы, кнопка включения, крепления для USB и аксессуаров, а также варианты установки радиатора над платой.
+
 [Все этапы](./ROADMAP.md) · [Посмотреть на сайте](https://fatalko.github.io/PanoramaCASE/#roadmap)
 
 ## Конфигурация в модели
@@ -48,6 +50,8 @@ The gallery shows the assembled case, cable routing and bare frame. Enlarge any 
 ### Roadmap
 
 **Current focus** — test the dovetail fit and stiffen the 420 mm radiator stand. A test build and assembly guide are next.
+
+**Planned** — mounting part generators for GPUs, cables, PSUs and motherboards, quick-release fasteners, a power button, USB and accessory mounts, and radiator placement above the motherboard.
 
 [Full roadmap](./ROADMAP.md#english) · [View on the site](https://fatalko.github.io/PanoramaCASE/#roadmap)
 
