@@ -10,9 +10,9 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 
 ## Дорожная карта
 
-**Сейчас** — проверка посадки направляющих и доработка стойки радиатора 420 мм. Затем — пробная сборка и инструкция.
+**Сейчас** разрабатываем кнопку включения ПК. В приоритете клавиатурный переключатель с кейкапом. Для сборки корпуса подготовим пошаговую инструкцию со схемами.
 
-**В планах** — генераторы опор и держателей для видеокарт, кабелей, блоков питания и материнских плат, быстросъёмные фиксаторы, кнопка включения, крепления для USB и аксессуаров, а также варианты установки радиатора над платой.
+**В планах** — генераторы опор и держателей для видеокарт, кабелей, блоков питания и материнских плат, печать всего корпуса с подгонкой деталей и примеркой всех комплектующих, быстросъёмные фиксаторы, крепления для USB и аксессуаров, а также варианты установки радиатора над платой.
 
 [Все этапы](./ROADMAP.md) · [Посмотреть на сайте](https://fatalko.github.io/PanoramaCASE/#roadmap)
 
@@ -60,9 +60,9 @@ The gallery shows the assembled case, cable routing and bare frame. Enlarge any 
 
 ### Roadmap
 
-**Current focus** — test the dovetail fit and stiffen the 420 mm radiator stand. A test build and assembly guide are next.
+**Current focus** — designing the PC power button around a keyboard switch and keycap. We’ll also prepare a step-by-step assembly guide with diagrams.
 
-**Planned** — mounting part generators for GPUs, cables, PSUs and motherboards, quick-release fasteners, a power button, USB and accessory mounts, and radiator placement above the motherboard.
+**Planned** — mounting part generators for GPUs, cables, PSUs and motherboards, a full case print and test fit of all parts and hardware, quick-release fasteners, USB and accessory mounts, and radiator placement above the motherboard.
 
 [Full roadmap](./ROADMAP.md#english) · [View on the site](https://fatalko.github.io/PanoramaCASE/#roadmap)
 
