@@ -2,11 +2,17 @@
 
 [![PanoramaCASEβ в сборе · Assembled PanoramaCASEβ](./images/panoramacase.webp)](https://fatalko.github.io/PanoramaCASE/)
 
-**[Открыть сайт · View live site](https://fatalko.github.io/PanoramaCASE/)** · [English](#english) · [Печатные детали · Printed parts](#printed-parts)
+**[Открыть сайт · View live site](https://fatalko.github.io/PanoramaCASE/)** · [English](#english) · [Печатные детали · Printed parts](#printed-parts) · [Дорожная карта · Roadmap](./ROADMAP.md)
 
 PanoramaCASEβ — открытый компьютерный корпус с модульной рамой для 3D-печати. Радиатор стоит вертикально рядом с материнской платой, видеокарта лежит на отдельной опоре, а каждый из шести накопителей установлен в собственной съёмной кассете.
 
 На сайте можно увеличить любой из трёх ракурсов — корпус в сборе, вид со стороны кабелей и раму без комплектующих. В разделе **«Комплектующие»** показано, как установлен каждый узел.
+
+## Дорожная карта
+
+**Сейчас** — проверка посадки направляющих и доработка стойки радиатора 420 мм. Затем — пробная сборка и инструкция.
+
+[Все этапы](./ROADMAP.md) · [Посмотреть на сайте](https://fatalko.github.io/PanoramaCASE/#roadmap)
 
 ## Конфигурация в модели
 
@@ -38,6 +44,12 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 PanoramaCASEβ is an open-frame PC case built around a modular, 3D-printable frame. A vertical radiator sits beside the motherboard, the graphics card rests on a dedicated support, and each of the six drives has its own removable tray.
 
 The gallery shows the assembled case, cable routing and bare frame. Enlarge any view for a closer look, or open **Components** to see how each part mounts.
+
+### Roadmap
+
+**Current focus** — test the dovetail fit and stiffen the 420 mm radiator stand. A test build and assembly guide are next.
+
+[Full roadmap](./ROADMAP.md#english) · [View on the site](https://fatalko.github.io/PanoramaCASE/#roadmap)
 
 ### Hardware in the CAD model
 
