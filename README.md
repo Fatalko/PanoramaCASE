@@ -2,7 +2,7 @@
 
 [![PanoramaCASEβ в сборе · Assembled PanoramaCASEβ](./images/panoramacase.webp)](https://fatalko.github.io/PanoramaCASE/)
 
-**[Открыть сайт · View live site](https://fatalko.github.io/PanoramaCASE/)** · [English](#english) · [Печатные детали · Printed parts](#printed-parts) · [Дорожная карта · Roadmap](./ROADMAP.md)
+**[Открыть сайт · View live site](https://fatalko.github.io/PanoramaCASE/)** · [English](#english) · [Печатные детали · Printed parts](#printed-parts) · [Дорожная карта · Roadmap](./ROADMAP.md) · [Обсуждения · Discussions](https://github.com/Fatalko/PanoramaCASE/discussions)
 
 PanoramaCASEβ — открытый компьютерный корпус с модульной рамой для 3D-печати. Радиатор стоит вертикально рядом с материнской платой, видеокарта лежит на отдельной опоре, а каждый из шести накопителей установлен в собственной съёмной кассете.
 
@@ -15,6 +15,17 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 **В планах** — генераторы опор и держателей для видеокарт, кабелей, блоков питания и материнских плат, быстросъёмные фиксаторы, кнопка включения, крепления для USB и аксессуаров, а также варианты установки радиатора над платой.
 
 [Все этапы](./ROADMAP.md) · [Посмотреть на сайте](https://fatalko.github.io/PanoramaCASE/#roadmap)
+
+## Как предложить изменение
+
+Если хотите сначала обсудить идею, откройте [Discussions → Ideas](https://github.com/Fatalko/PanoramaCASE/discussions/categories/ideas). Вопросы по проекту можно задать в [Q&A](https://github.com/Fatalko/PanoramaCASE/discussions/categories/q-a).
+
+1. Войдите в GitHub и проверьте [дорожную карту](./ROADMAP.md) и [открытые запросы](https://github.com/Fatalko/PanoramaCASE/issues). Если похожий запрос уже есть, добавьте детали в комментарии к нему.
+2. [Откройте форму запроса на изменение](https://github.com/Fatalko/PanoramaCASE/issues/new?template=change-ru.yml). Её также можно найти через **Issues → New issue → Запрос на изменение (RU)**.
+3. Дайте запросу короткое название, например «Опора для двухслотовой видеокарты». Укажите узел, опишите проблему и желаемый результат. Для проверки совместимости пригодятся модель комплектующего, размеры в миллиметрах, фото или эскиз.
+4. Нажмите **Create issue**. Обсуждение и ответы будут доступны в созданном запросе. Для каждой отдельной задачи создавайте свой запрос.
+
+Запросы и вложения публичны. Не прикладывайте личные данные и закрытые CAD-файлы. Чтобы предложить изменение, достаточно описания.
 
 ## Конфигурация в модели
 
@@ -54,6 +65,17 @@ The gallery shows the assembled case, cable routing and bare frame. Enlarge any 
 **Planned** — mounting part generators for GPUs, cables, PSUs and motherboards, quick-release fasteners, a power button, USB and accessory mounts, and radiator placement above the motherboard.
 
 [Full roadmap](./ROADMAP.md#english) · [View on the site](https://fatalko.github.io/PanoramaCASE/#roadmap)
+
+### How to request a change
+
+To discuss an early idea, start in [Discussions → Ideas](https://github.com/Fatalko/PanoramaCASE/discussions/categories/ideas). For project questions, use [Q&A](https://github.com/Fatalko/PanoramaCASE/discussions/categories/q-a).
+
+1. Sign in to GitHub and check the [roadmap](./ROADMAP.md#english) and [open issues](https://github.com/Fatalko/PanoramaCASE/issues). If a similar request exists, add your details in a comment.
+2. [Open the change request form](https://github.com/Fatalko/PanoramaCASE/issues/new?template=change-en.yml) or go to **Issues → New issue → Change request (EN)**.
+3. Use a short title such as “Support for a dual-slot GPU”. Name the part, describe the problem and explain what you want to change. For fit questions, include the hardware model, dimensions in millimeters and a photo or sketch if available.
+4. Select **Create issue**. Follow the discussion in that issue and open a separate request for each independent change.
+
+Issues and attachments are public. Keep personal information and private CAD files out of your submission. A written description is enough.
 
 ### Hardware in the CAD model
 

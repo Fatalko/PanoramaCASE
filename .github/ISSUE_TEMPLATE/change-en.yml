@@ -1,0 +1,31 @@
+name: Change request (EN)
+description: Suggest a change to the case, website or documentation.
+body:
+  - type: input
+    id: area
+    attributes:
+      label: "What would you like to change?"
+      description: "For example, the GPU support or the parts catalog on the website."
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: "Problem or use case"
+      description: "What is difficult or impossible today? Describe when it happens."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Desired outcome"
+      description: "What should change? Include a possible solution if you have one."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Hardware, dimensions and illustrations"
+      description: "If relevant, include the hardware model, dimensions in mm and project version. Attach photos or sketches without personal information."
+    validations:
+      required: false

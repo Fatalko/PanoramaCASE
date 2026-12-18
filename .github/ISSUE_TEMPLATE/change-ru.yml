@@ -1,0 +1,31 @@
+name: Запрос на изменение (RU)
+description: Предложить изменение конструкции, сайта или документации.
+body:
+  - type: input
+    id: area
+    attributes:
+      label: "Что хотите изменить?"
+      description: "Например, опору видеокарты или каталог деталей на сайте."
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: "Проблема или задача"
+      description: "Что не получается сейчас? Укажите условия, при которых это происходит."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Желаемый результат"
+      description: "Что должно измениться? Если есть идея решения, опишите её."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Оборудование, размеры и иллюстрации"
+      description: "Если это важно, укажите модель комплектующего, размеры в мм и версию проекта. Приложите фото или эскиз без личных данных."
+    validations:
+      required: false
