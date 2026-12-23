@@ -10,7 +10,7 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 
 ## Дорожная карта
 
-**Сейчас** разрабатываем кнопку включения ПК. В приоритете клавиатурный переключатель с кейкапом. Для сборки корпуса подготовим пошаговую инструкцию со схемами.
+**Сейчас** разрабатываем кнопку включения ПК. В [модели кнопки v7](./images/button.webp) проверили ход кейкапа 4 мм. Впереди — крепление к раме. Для сборки корпуса подготовим пошаговую инструкцию со схемами.
 
 **В планах** — генераторы опор и держателей для видеокарт, кабелей, блоков питания и материнских плат, печать всего корпуса с подгонкой деталей и примеркой всех комплектующих, быстросъёмные фиксаторы, крепления для USB и аксессуаров, а также варианты установки радиатора над платой.
 
@@ -44,7 +44,7 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 
 ## Публичная версия
 
-Рендеры созданы по модели Autodesk Fusion **v253** по состоянию на 17 декабря 2026 года. В репозитории опубликована готовая страница [index.html](./index.html) со встроенными изображениями. Для просмотра без интернета скачайте этот файл и откройте его в браузере.
+Рендеры созданы по модели Autodesk Fusion **v256** по состоянию на 19 декабря 2026 года. В репозитории опубликована готовая страница [index.html](./index.html) со встроенными изображениями. Для просмотра без интернета скачайте этот файл и откройте его в браузере.
 
 Исходники проекта, 3D-геометрия и файлы для печати в публичную сборку не входят.
 
@@ -52,7 +52,7 @@ PanoramaCASEβ — открытый компьютерный корпус с м�
 
 ## English
 
-**[Explore PanoramaCASEβ](https://fatalko.github.io/PanoramaCASE/)** · Select **EN** in the header. [View all 50 printed parts](#printed-parts).
+**[Explore PanoramaCASEβ](https://fatalko.github.io/PanoramaCASE/)** · Select **EN** in the header. [View all 51 printed parts](#printed-parts).
 
 PanoramaCASEβ is an open-frame PC case built around a modular, 3D-printable frame. A vertical radiator sits beside the motherboard, the graphics card rests on a dedicated support, and each of the six drives has its own removable tray.
 
@@ -60,7 +60,7 @@ The gallery shows the assembled case, cable routing and bare frame. Enlarge any 
 
 ### Roadmap
 
-**Current focus** — designing the PC power button around a keyboard switch and keycap. We’ll also prepare a step-by-step assembly guide with diagrams.
+**Current focus** — designing the PC power button around a keyboard switch and keycap. The [v7 button assembly](./images/button.webp) clears 4 mm of travel in CAD. We’ll also prepare a step-by-step assembly guide with diagrams.
 
 **Planned** — mounting part generators for GPUs, cables, PSUs and motherboards, a full case print and test fit of all parts and hardware, quick-release fasteners, USB and accessory mounts, and radiator placement above the motherboard.
 
@@ -94,13 +94,13 @@ Issues and attachments are public. Keep personal information and private CAD fil
 
 ### Public release
 
-The renders show Autodesk Fusion model **v253** as of 17 December 2026. To browse offline, download [index.html](./index.html) and open it in a browser. All images used by the site are embedded in the page.
+The renders show Autodesk Fusion model **v256** as of 19 December 2026. To browse offline, download [index.html](./index.html) and open it in a browser. All images used by the site are embedded in the page.
 
 The public release excludes project source files, 3D geometry and print files.
 
 ## Printed parts
 
-**Печатные детали · 50**
+**Печатные детали · 51**
 
 Рама показана в графитовом цвете, фиксаторы выделены оранжевым. Раскройте узел и нажмите на изображение, чтобы увеличить его. Масштаб у каждой детали свой.
 
@@ -118,7 +118,7 @@ The frame is shown in graphite with orange retainers. Expand a group and select 
 </details>
 
 <details>
-<summary><strong>Держатели платы и соединения · Motherboard brackets and joints</strong> (8)</summary>
+<summary><strong>Держатели платы и соединения · Motherboard brackets and joints</strong> (9)</summary>
 
 | | |
 |:---:|:---:|
@@ -126,6 +126,7 @@ The frame is shown in graphite with orange retainers. Expand a group and select 
 | [![Шпонка стыка №1 · Joint key #1](./images/parts/p16.webp)](./images/parts/p16.webp)<br>**Шпонка стыка №1**<br>Joint key #1 | [![Шпонка стыка №2 · Joint key #2](./images/parts/p17.webp)](./images/parts/p17.webp)<br>**Шпонка стыка №2**<br>Joint key #2 |
 | [![Шпонка стыка №3 · Joint key #3](./images/parts/p18.webp)](./images/parts/p18.webp)<br>**Шпонка стыка №3**<br>Joint key #3 | [![Стопор шпонки №1 · Key retainer #1](./images/parts/p19.webp)](./images/parts/p19.webp)<br>**Стопор шпонки №1**<br>Key retainer #1 |
 | [![Стопор шпонки №2 · Key retainer #2](./images/parts/p20.webp)](./images/parts/p20.webp)<br>**Стопор шпонки №2**<br>Key retainer #2 | [![Стопор шпонки №3 · Key retainer #3](./images/parts/p21.webp)](./images/parts/p21.webp)<br>**Стопор шпонки №3**<br>Key retainer #3 |
+| [![Съёмный стопор МП1 · Removable retainer for bracket #1](./images/parts/p51.webp)](./images/parts/p51.webp)<br>**Съёмный стопор МП1**<br>Removable retainer for bracket #1 | |
 
 </details>
 

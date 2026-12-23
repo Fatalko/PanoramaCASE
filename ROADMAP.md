@@ -4,11 +4,13 @@
 
 ### 1 · Готово в CAD — Модульная рама
 
-В Fusion собрана рама с отдельными опорами для видеокарты и радиатора. В каталоге можно найти на раме каждую из 50 печатных деталей.
+В Fusion собрана рама с отдельными опорами для видеокарты и радиатора. В каталоге показано расположение всех деталей рамы. Всего их 51.
 
 ### 2 · В работе — Разработка кнопки включения ПК
 
-Спроектировать кнопку включения и её крепление на раме. Сначала опробовать клавиатурный переключатель с кейкапом, затем сравнить его с другими вариантами кнопок.
+В Fusion проверили ход кнопки с кейкапом DSA 1u. При нажатии на 4 мм кейкап не задевает корпус переключателя. Следующий шаг — спроектировать крепление кнопки на раме.
+
+[![Кнопка включения · Power Button v7](./images/button.webp)](./images/button.webp)
 
 ### 3 · В планах — Инструкция по сборке
 
@@ -35,11 +37,11 @@ _Сроки публикации CAD-модели и файлов для печ�
 
 ### 1 · CAD complete — Modular frame
 
-The Fusion assembly includes dedicated GPU and radiator supports. The parts catalog shows where each of the 50 printed parts fits.
+The Fusion assembly includes dedicated GPU and radiator supports. The parts catalog shows where each of the 51 printed parts fits.
 
 ### 2 · In progress — PC power button design
 
-Design a power button and its frame mount. Start with a keyboard switch and keycap, then compare it with other button designs.
+The DSA 1u keycap clears the switch housing through 4 mm of travel in Fusion. Next, we’ll design a mount for the frame. [View the button assembly](./images/button.webp).
 
 ### 3 · Planned — Assembly guide
 
